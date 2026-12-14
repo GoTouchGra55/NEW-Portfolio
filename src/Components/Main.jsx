@@ -58,7 +58,7 @@ export default function Main() {
           <img
             src={Satellite}
             alt="Satellite"
-            className="w-full max-w-full scale-130 object-contain -rotate-20"
+            className="w-full max-w-full scale-130 mt-8 bg-red-500 object-contain -rotate-20"
           />
         </div>
       </section>

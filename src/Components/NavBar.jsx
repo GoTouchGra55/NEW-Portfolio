@@ -6,7 +6,11 @@ const items = ["~/", "projects", "logs", "research", "about", "contact"];
 export default function NavBar() {
   const [active, setActive] = useState("~/");
   return (
-    <nav className="grid grid-cols-2 w-screen p-5 bg-bg text-xl text-text-primary font-mono items-center">
+    <nav
+      className="grid grid-cols-2 w-screen p-5 bg-bg/80 
+      text-text-primary backdrop-blur-3xl font-mono 
+      items-center fixed top-0 left-0 z-50 text-xl"
+    >
       <div className="flex items-center gap-4 ml-5">
         <img
           src={PFP}

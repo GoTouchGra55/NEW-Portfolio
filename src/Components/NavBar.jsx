@@ -6,7 +6,7 @@ const items = ["~/", "projects", "logs", "research", "about", "contact"];
 export default function NavBar() {
   const [active, setActive] = useState("~/");
   return (
-    <nav className="grid grid-cols-2 w-screen p-5 bg-bg text-2xl text-text-primary font-mono items-center">
+    <nav className="grid grid-cols-2 w-screen p-5 bg-bg text-xl text-text-primary font-mono items-center">
       <div className="flex items-center gap-4 ml-5">
         <img
           src={PFP}
@@ -15,7 +15,7 @@ export default function NavBar() {
         />
         <a href="/">@GoTouchGra55</a>
       </div>
-      <div className="flex gap-5 text-text-secondary justify-end">
+      <div className="flex gap-5 text-text-secondary justify-end pr-3">
         {items.map((item) => (
           <a
             key={item}

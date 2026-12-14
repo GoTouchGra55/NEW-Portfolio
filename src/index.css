@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+:root {
+  overflow-x: hidden;
+}
+
 @theme {
   --color-bg: #080c0b;
   --color-surface: #111715;

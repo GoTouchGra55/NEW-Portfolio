@@ -10,7 +10,10 @@ const interests = [
 export default function Main() {
   return (
     <main className="min-h-screen bg-bg text-accent font-mono">
+
+      {/* Small border */}
       <div className="h-px w-full bg-border mb-px" />
+
       <section className="grid grid-cols-[60%_40%] w-screen min-h-full px-10 py-20">
         <div className="text-sm">
           <p className="mb-8">// hi, i'm shaurya</p>
@@ -58,7 +61,7 @@ export default function Main() {
           <img
             src={Satellite}
             alt="Satellite"
-            className="w-full max-w-full scale-130 mt-8 bg-red-500 object-contain -rotate-20"
+            className="w-full max-w-full scale-130 mt-8 object-contain -rotate-20"
           />
         </div>
       </section>

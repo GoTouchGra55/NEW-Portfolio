@@ -7,8 +7,6 @@ const interests = [
   "Hardware Engineering",
 ];
 
-const size = 200;
-
 export default function Main() {
   return (
     <main className="min-h-screen bg-bg text-accent font-mono">
@@ -37,17 +35,20 @@ export default function Main() {
             <a
               href="#projects"
               className="inline-flex items-center gap-3 px-5 py-3
-  border border-accent rounded-xl text-accent
-  hover:bg-accent hover:text-bg transition-colors duration-200"
+                  border border-accent rounded-xl text-accent
+                hover:bg-accent hover:text-bg transition-colors 
+                  duration-200"
             >
               View Projects
-              <span className="text-xl">→</span>
+              <span className="text-xl">►</span>
             </a>
 
             <a
               href="#about"
-              className="px-5 py-3 text-text-secondary
-    hover:text-accent transition-colors duration-200"
+              className="flex px-5 py-3 text-text-secondary
+                  hover:text-accent transition-colors 
+                  items-center duration-200 text-xl underline
+                  underline-offset-10"
             >
               About Me
             </a>
@@ -57,7 +58,7 @@ export default function Main() {
           <img
             src={Satellite}
             alt="Satellite"
-            className="w-full max-w-full object-contain -rotate-20"
+            className="w-full max-w-full scale-130 object-contain -rotate-20"
           />
         </div>
       </section>

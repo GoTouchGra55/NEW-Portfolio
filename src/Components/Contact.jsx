@@ -8,7 +8,7 @@ export default function Contact() {
       id="contact"
       className="flex justify-center items-center bg-bg text-white/90 pb-10"
     >
-      <div className="font-mono text-lg w-[40vw]">
+      <div className="font-mono text-lg w-[40vw] px-5">
         <h1 className="text-2xl pb-5">Contact Me!</h1>
         <p className="pb-3">
           I’m open to collaborations, research discussions, and meaningful

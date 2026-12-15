@@ -1,4 +1,4 @@
-import ProjectCard from "./ProjectCard";
+import ProjectCard from "../Components/ProjectCard";
 import CASSINI from "../assets/CASSINI-v2.png";
 import FOC from "../assets/FOC.png";
 import NOT618 from "../assets/NOT-618.png";

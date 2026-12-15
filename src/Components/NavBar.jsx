@@ -1,10 +1,16 @@
-import { useState } from "react";
+import { NavLink } from "react-router-dom";
 import PFP from "../assets/PFP.jpeg";
 
-const items = ["~/", "projects", "logs", "research", "about", "contact"];
+const items = [
+  { name: "~/", path: "/" },
+  { name: "projects", path: "/projects" },
+  { name: "logs", path: "/logs" },
+  { name: "research", path: "/research" },
+  { name: "about", path: "/about" },
+  { name: "contact", path: "/contact" },
+];
 
 export default function NavBar() {
-  const [active, setActive] = useState("~/");
   return (
     <nav
       className="grid grid-cols-2 w-screen p-5 bg-bg/80 
@@ -21,19 +27,24 @@ export default function NavBar() {
       </div>
       <div className="flex gap-5 text-text-secondary justify-end pr-3">
         {items.map((item) => (
-          <a
-            key={item}
-            href={item === "~/" ? "/" : `#${item}`}
-            onClick={() => setActive(item)}
-            className={`hover:text-accent transition-colors duration-200 cursor-pointer
-            relative pb-1 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 
-            after:bg-[#182F29]/70 after:transition-all after:duration-300
-            ${active === item ? "text-accent" : "text-text-secondary"}
-            ${active === item ? "after:w-full" : "hover:after:w-full"}
-            `}
+          <NavLink
+            key={item.path}
+            to={item.path}
+            end={item.path === "/"}
+            className={({ isActive }) =>
+              `relative pb-1 cursor-pointer transition-colors duration-200
+              after:absolute after:bottom-0 after:left-0 after:h-0.5
+              after:w-0 after:bg-[#182F29]/70
+              after:transition-all after:duration-300
+              ${
+                isActive
+                  ? "text-accent after:w-full"
+                  : "text-text-secondary hover:text-accent hover:after:w-full"
+              }`
+            }
           >
-            {item}
-          </a>
+            {item.name}
+          </NavLink>
         ))}
       </div>
     </nav>

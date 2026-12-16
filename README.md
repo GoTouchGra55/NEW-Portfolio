@@ -1,16 +1,27 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### I made a new web portfolio!
 
-Currently, two official plugins are available:
+My original one was [this](https://shauryatamang.netlify.app). It was quite good for my first portfolio website. But as time went on, I was feeling that this was not my theme. So, I opted for a more terminal like theme. Currently, it has only a few sections and isn't much of the site I imagined.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Website](image.png)
 
-## React Compiler
+In the coming days, I plan to turn it into the coolest web portfolio you'll ever see.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Feel free to reuse this for your personal projects!
 
-## Expanding the ESLint configuration
+## Installing locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repo
+   > $ git clone git@github.com:GoTouchGra55/NEW-Portfolio.git
+2. Navigate to the destination folder
+   > $ cd NEW-Portfolio
+3. Install the dependencies
+   > $ npm install
+4. Run the dev server
+   > $ npm run dev
+Have fun coding!
+
+## Author
+
+#### @GoTouchGra55 (Shaurya)

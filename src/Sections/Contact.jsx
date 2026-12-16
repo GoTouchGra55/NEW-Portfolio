@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <div
       id="contact"
-      className="flex justify-center items-center bg-bg text-white/90 pb-10"
+      className="flex justify-center items-center bg-bg text-white/90 pt-20 pb-25"
     >
       <div className="font-mono text-lg w-[40vw] px-5">
         <h1 className="text-2xl pb-5">Contact Me!</h1>

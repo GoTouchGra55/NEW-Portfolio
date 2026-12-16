@@ -2,6 +2,8 @@
 
 :root {
   overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 8rem;
 }
 
 @theme {

@@ -1,3 +1,3 @@
 export default function ComingSoon() {
-  return <div>Coming soon</div>;
+  return <div className="text-xl font-mono text-center">Coming soon</div>;
 }

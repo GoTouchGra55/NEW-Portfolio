@@ -29,7 +29,10 @@ const feats = [
 
 export default function Projects() {
   return (
-    <div id="projects" className="bg-bg px-10 text-white/90 font-mono text-2xl">
+    <div
+      id="projects"
+      className="bg-bg px-10 pb-30 text-white/90 font-mono text-2xl"
+    >
       <div className="flex justify-between items-center pb-5">
         <div>Featured Projects</div>
         <div className="text-sm text-accent hover:text-accent-hover transition-colors delay-100">
